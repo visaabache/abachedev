@@ -1,6 +1,7 @@
 // Cloudflare Worker for abachedev.com: serves this folder as the website (static assets),
 // and runs worker/index.js only for /api/* (the Google reviews endpoint).
-// Deploy: `npx wrangler deploy`, or connect the GitHub repository in the Cloudflare dashboard.
+// Deploy: automatic. Cloudflare Workers Builds deploys every push to claude/website-creator-service-nw4d7c
+// (Settings > Builds in the dashboard). `npx wrangler deploy` still works by hand.
 // Files listed in .assetsignore are not uploaded as website files.
 {
   "name": "abachedev",

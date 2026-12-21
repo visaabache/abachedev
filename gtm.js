@@ -1,4 +1,5 @@
-// Google Tag Manager, container GTM-ML5X64CG (Google Analytics 4 and Google Ads tags are set up inside it).
+// Google Tag Manager, container GTM-ML5X64CG. Inside it: the Google tag for Google Analytics 4 (G-7PFZ1DE1BH)
+// and GA4 event tags on the custom events sent by script.js (whatsapp_click, book_call, generate_lead).
 // Served from this site so the Content-Security-Policy in _headers needs no inline-script exception.
 (function (w, d, id) {
   w.dataLayer = w.dataLayer || [];
