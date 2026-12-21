@@ -116,6 +116,19 @@ document.querySelectorAll("[data-package]").forEach((btn) =>
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+// Analytics events for Google Tag Manager (gtm.js): in GTM, use a "Custom Event" trigger with these names.
+// whatsapp_click (chat widget or any wa.me link), book_call (Google Calendar booking link), generate_lead (contact form sent)
+function track(event, params) {
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event, ...params });
+}
+document.addEventListener("click", (e) => {
+  const a = e.target.closest && e.target.closest("a[href]");
+  if (!a) return;
+  if (/^https:\/\/wa\.me\//.test(a.href)) track("whatsapp_click", { link_location: a.closest("footer") ? "footer" : "page" });
+  else if (a.href.includes("calendar.app.google")) track("book_call", { link_location: a.closest("footer") ? "footer" : "page" });
+}, true);
+
 // Scroll progress bar + header shadow
 const progress = document.querySelector(".scroll-progress");
 const header = document.querySelector(".site-header");
@@ -381,6 +394,7 @@ if (form) form.addEventListener("submit", async (e) => {
       }
       form.reset();
       setStatus(T.formSent, "ok");
+      track("generate_lead", { form_package: data.package || "" });
     } catch {
       setStatus(T.formError(CONFIG.contactEmail), "err");
     } finally {
@@ -391,6 +405,7 @@ if (form) form.addEventListener("submit", async (e) => {
 
   const subject = T.mailSubject(data.package);
   const body = T.mailBody(data);
+  track("generate_lead", { form_package: data.package || "", method: "email" });
   window.location.href = `mailto:${CONFIG.contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   setStatus(T.mailOpening, "ok");
 });
@@ -407,6 +422,7 @@ if (form) form.addEventListener("submit", async (e) => {
   function openChat(message) {
     const text = encodeURIComponent((message || "").trim() || defaultMsg);
     if (CONFIG.whatsappNumber) {
+      track("whatsapp_click", { link_location: "chat_widget" });
       window.open(`https://wa.me/${CONFIG.whatsappNumber}?text=${text}`, "_blank", "noopener");
     } else {
       // No number configured yet: fall back to the contact form
