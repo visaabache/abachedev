@@ -8,9 +8,9 @@ Conversions are already tracked: **Contact** (`whatsapp_click`) and **Book appoi
 | Campaign | Type | Budget | What it does |
 | --- | --- | --- | --- |
 | `Search · Création site web · Maroc` | Search | 60 DH/day | Text ads on Google when people search for a website, an online shop or a price |
-| `Demand Gen · Reels · Maroc` | Demand Gen (video) | 40 DH/day | Your vertical Reels on YouTube Shorts, YouTube, Discover and Gmail |
+| `Demand Gen · Reels · Maroc` | Demand Gen (video) | 40 DH/day | Your Instagram Reels on YouTube Shorts, YouTube, Discover and Gmail |
 
-No prices in the ads: only "devis gratuit", "prix fixes", "paiement en 2 fois". The Reels used are the ones without prices.
+No prices in the ads: only "devis gratuit", "prix fixes", "paiement en 2 fois". The videos are the Reels already posted on Instagram.
 
 ---
 
@@ -269,28 +269,21 @@ Support offert
 
 ## 2. Demand Gen campaign with the Reels (40 DH/day)
 
-**Before you start: put the Reels on YouTube.** Google Ads only plays videos from YouTube. Upload these files from the zip to your YouTube channel as **Unlisted** (not public), and keep the links:
+**Before you start: put the Reels on YouTube.** Google Ads only plays videos from YouTube. Upload the **Reels you posted on Instagram** (the same files, from the zip) to your YouTube channel as **Unlisted** (not public), and keep the links. None of them shows your prices.
 
-| Ad group | Video file |
+| Video ad | Reels (max 5 per ad) |
 | --- | --- |
-| FR | `abachedev-pub-reel-r1-concurrent.mp4` |
-| FR | `abachedev-reel-se-code-tout-seul.mp4` |
-| FR | `abachedev-reel-pendant-que-vous-dormez.mp4` |
-| FR | `abachedev-reel-mettez-pause.mp4` |
-| FR | `abachedev-pub-reel-r4-reflexion.mp4` |
-| AR | `abachedev-pub-reel-ar5-hanout.mp4` |
-| AR | `abachedev-pub-reel-ar1-concurrent.mp4` |
-| AR | `abachedev-pub-reel-ar4-reflexion.mp4` |
+| **Ad 1 · Clients** | Reel 01 · Il appelle votre concurrent (`abachedev-reel-01-concurrent.mp4`) · Reel 10 · Ce que vous obtenez (`abachedev-reel-10-offre.mp4`) · Reel 06 · Le bouton qui rapporte (`abachedev-reel-06-bouton-whatsapp.mp4`) · Reel 09 · Êtes-vous sur la carte ? (`abachedev-reel-09-google-maps.mp4`) · Pin 3 · Pendant que vous dormez (`abachedev-reel-pendant-que-vous-dormez.mp4`) |
+| **Ad 2 · Confiance** | Reel 03 · Avant / après (`abachedev-reel-03-avant-apres.mp4`) · Reel 04 · 3 erreurs (`abachedev-reel-04-3-erreurs.mp4`) · Reel 08 · Votre site en 4 étapes (`abachedev-reel-08-4-etapes.mp4`) · Pin 1 · Le Reel qui se code tout seul (`abachedev-reel-se-code-tout-seul.mp4`) · Pin 2 · Mettez PAUSE (`abachedev-reel-mettez-pause.mp4`) |
 
-Not used, because they show a price: R2 / AR2 (prix) and R3 / AR3 (5 jours).
+Only Reels you actually posted on Instagram: if one of these was not posted, leave it out. The Reels are in French, so this campaign has one **French** ad group; Arabic speakers are reached by the Arabic ad group of the Search campaign.
 
 **Create it** (Campaigns → ➕ New campaign):
 1. Objective **Leads** → type **Demand Gen** → conversion goals **Contact** and **Book appointment**.
 2. Name: `Demand Gen · Reels · Maroc` · **Budget:** 40 DH per day · **Bidding:** Maximize conversions (no target for now).
-3. **Ad group FR:** locations Morocco · language **French** · audience: *Optimised targeting ON* + a custom segment "People who searched for": `création site web`, `agence web maroc`, `boutique en ligne`, `site e-commerce`, `devis site internet` · channels: all (YouTube Shorts, In-Feed, In-Stream, Discover, Gmail).
-4. **Ad group AR:** same, language **Arabic**, segment terms: `تصميم موقع إلكتروني`, `إنشاء متجر إلكتروني`, `تصميم مواقع المغرب`.
-5. In each ad group, one **Video ad** with all its videos, the logo, business name `AbacheDev`, call to action **Contact us** (Nous contacter), and the texts below.
-### Video ad FR · Final URL `https://abachedev.com/`
+3. **Ad group (French):** locations Morocco · language **French** · audience: *Optimised targeting ON* + a custom segment "People who searched for": `création site web`, `agence web maroc`, `boutique en ligne`, `site e-commerce`, `devis site internet` · channels: all (YouTube Shorts, In-Feed, In-Stream, Discover, Gmail).
+4. In this ad group, create **two Video ads** (Ad 1 and Ad 2 above), each with its 5 videos, the logo, business name `AbacheDev`, call to action **Contact us** (Nous contacter), and the French texts below.
+### Video ad texts (Ad 1 and Ad 2) · Final URL `https://abachedev.com/`
 
 Headlines (max 40):
 ```text
@@ -312,29 +305,6 @@ AbacheDev : sites rapides, optimisés pour Google, en français, arabe ou anglai
 Prix fixe validé avant de commencer, paiement en deux fois. Écrivez-nous sur WhatsApp.
 Un seul interlocuteur du premier échange à la mise en ligne. Devis gratuit sous 24 h.
 Réservez un appel découverte gratuit et recevez votre devis sous 24 h.
-```
-### Video ad AR · Final URL `https://abachedev.com/ar/`
-
-Headlines (max 40):
-```text
-حانوتك ديما محلول
-موقعك الإلكتروني بالمغرب
-عرض سعر مجاني في 24 ساعة
-الدفع على دفعتين
-تواصل معنا عبر واتساب
-```
-Long headlines (max 90):
-```text
-موقع إلكتروني سريع وجميل يجلب لك الزبناء حتى وأنت نائم.
-بدون موقع، الزبون كيعيّط لمنافسك. عرض سعر مجاني خلال 24 ساعة.
-موقع تعريفي أو متجر إلكتروني جاهز في 1 إلى 3 أسابيع، مع تحسين محركات البحث.
-```
-Descriptions (max 90):
-```text
-AbacheDev: مواقع سريعة ومهيأة لـGoogle بالعربية والفرنسية والإنجليزية.
-سعر ثابت قبل البدء والدفع على دفعتين. تواصل معنا عبر واتساب.
-محاور واحد من أول نقاش حتى إطلاق الموقع. عرض سعر مجاني خلال 24 ساعة.
-احجز مكالمة تعارف مجانية واحصل على عرض السعر خلال 24 ساعة.
 ```
 ---
 
