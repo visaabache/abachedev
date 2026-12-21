@@ -1,4 +1,4 @@
-// Google Tag Manager, container GTM-K2J7JRFF (Google Analytics 4 and Google Ads tags are set up inside it).
+// Google Tag Manager, container GTM-ML5X64CG (Google Analytics 4 and Google Ads tags are set up inside it).
 // Served from this site so the Content-Security-Policy in _headers needs no inline-script exception.
 (function (w, d, id) {
   w.dataLayer = w.dataLayer || [];
@@ -7,4 +7,4 @@
   s.async = true;
   s.src = 'https://www.googletagmanager.com/gtm.js?id=' + id;
   d.head.appendChild(s);
-})(window, document, 'GTM-K2J7JRFF');
+})(window, document, 'GTM-ML5X64CG');
