@@ -66,36 +66,31 @@ Création de sites web au Maroc : sites vitrines, boutiques en ligne, SEO.
 #siteweb #maroc #webdesign #abachedev
 ```
 
-## 4. The 10 Reels as Shorts
+## 4. The 10 Reels: for Google Ads only
 
-Upload the Reels you posted on Instagram (folder `4-reels-instagram` of the zip). For Google Ads they must already be on YouTube, so upload all 10 today as **Unlisted**, then switch them to **Public** one by one following the calendar below. Changing an Unlisted video to Public does not affect the ads.
+The Reels are uploaded to YouTube **only so Google Ads can use them**. They stay **Unlisted**: nobody finds them on the channel or in search, but the ads can play them. They are not published as Shorts.
 
-| Public on | File | Title |
-| --- | --- | --- |
-| Mon 22 Dec | `abachedev-reel-01-concurrent.mp4` | Il vous cherche sur Google… et appelle votre concurrent 😬 #Shorts |
-| Wed 24 Dec | `abachedev-reel-se-code-tout-seul.mp4` | Ce Reel s'est codé tout seul 👀 #Shorts |
-| Fri 26 Dec | `abachedev-reel-10-offre.mp4` | Pas encore de site web ? Voici ce que vous obtenez ✅ #Shorts |
-| Mon 29 Dec | `abachedev-reel-pendant-que-vous-dormez.mp4` | Votre site travaille même la nuit 🌙 #Shorts |
-| Wed 31 Dec | `abachedev-reel-06-bouton-whatsapp.mp4` | Le bouton qui vous rapporte des clients 📲 #Shorts |
-| Fri 2 Jan | `abachedev-reel-mettez-pause.mp4` | Mettez pause : sur quel site tombez-vous ? 🎰 #Shorts |
-| Mon 5 Jan | `abachedev-reel-03-avant-apres.mp4` | Avant / après : la refonte d'un site web #Shorts |
-| Wed 7 Jan | `abachedev-reel-09-google-maps.mp4` | Êtes-vous sur la carte quand on vous cherche ? 📍 #Shorts |
-| Fri 9 Jan | `abachedev-reel-04-3-erreurs.mp4` | 3 erreurs qui font fuir vos clients ❌ #Shorts |
-| Mon 12 Jan | `abachedev-reel-08-4-etapes.mp4` | Votre site web en 4 étapes simples #Shorts |
+Upload the 10 files from the folder `4-reels-instagram` of the zip: Visibility **Unlisted**, **No, it's not made for kids**, a simple title so you can find them when building the ad (e.g. `AbacheDev – Il appelle votre concurrent`).
 
-For each upload: description from the template above (it fills in by itself once the upload defaults are saved), **No, it's not made for kids**, and add the Short to a playlist **"Conseils pour votre site web"**.
+| File | Title |
+| --- | --- |
+| `abachedev-reel-01-concurrent.mp4` | AbacheDev – Il appelle votre concurrent |
+| `abachedev-reel-10-offre.mp4` | AbacheDev – Ce que vous obtenez |
+| `abachedev-reel-06-bouton-whatsapp.mp4` | AbacheDev – Le bouton qui rapporte |
+| `abachedev-reel-09-google-maps.mp4` | AbacheDev – Êtes-vous sur la carte |
+| `abachedev-reel-pendant-que-vous-dormez.mp4` | AbacheDev – Pendant que vous dormez |
+| `abachedev-reel-03-avant-apres.mp4` | AbacheDev – Avant / après |
+| `abachedev-reel-04-3-erreurs.mp4` | AbacheDev – 3 erreurs |
+| `abachedev-reel-08-4-etapes.mp4` | AbacheDev – Votre site en 4 étapes |
+| `abachedev-reel-se-code-tout-seul.mp4` | AbacheDev – Le Reel qui se code tout seul |
+| `abachedev-reel-mettez-pause.mp4` | AbacheDev – Mettez pause |
 
-**Pinned comment** on each Short: `Un projet de site ? Écrivez-nous sur WhatsApp : +212 677-047171 💬`
+Then add them to the Demand Gen campaign (see `../google-ads/README.md`, section 2): in the video ad, search by title or paste each video's link.
 
 ## 5. Channel home page (Customisation → Layout)
 
-- **Featured video for new visitors:** "Il vous cherche sur Google… et appelle votre concurrent" (once it is Public).
 - **Sections:** Shorts · Playlist "Conseils pour votre site web".
 
 ## 6. The two Fly Abroad videos already on the channel
 
 They are about a client's business (study abroad), not about AbacheDev, so they confuse new visitors. Set them to **Private** (YouTube Studio → Content → Visibility → Private). They stay in your account and you can make them Public again later.
-
-## Posting rhythm after the 10 Reels
-
-Three Shorts a week (Monday, Wednesday, Friday, around 19:00): every new Reel you post on Instagram goes on YouTube the same day, with a title from its Instagram caption and `#Shorts`.

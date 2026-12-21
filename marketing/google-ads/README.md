@@ -269,7 +269,7 @@ Support offert
 
 ## 2. Demand Gen campaign with the Reels (40 DH/day)
 
-**Before you start: put the Reels on YouTube.** Google Ads only plays videos from YouTube. Upload the **Reels you posted on Instagram** (the same files, from the zip) to your YouTube channel as **Unlisted** (not public), and keep the links. None of them shows your prices.
+**Before you start: put the Reels on YouTube.** Google Ads only plays videos from YouTube. Upload the **Reels you posted on Instagram** (the same files, from the zip) to your YouTube channel as **Unlisted** (not public, not posted as Shorts: only the ads use them), and keep the links. None of them shows your prices.
 
 | Video ad | Reels (max 5 per ad) |
 | --- | --- |
