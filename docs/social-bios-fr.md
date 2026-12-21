@@ -188,8 +188,8 @@ Votre site est en ligne en 1 à 3 semaines (environ 5 jours pour un site d’une
 
 Mes formules (prix fixe, aucun frais caché)
 • Starter : 2 990 DH, site d’une page, livré en 5 jours
-• Business : 6 990 DH, jusqu’à 5 pages, design sur mesure, SEO complet et Google Analytics, 1 mois de support, livré en 2 semaines
-• E-commerce : 12 990 DH, jusqu’à 10 pages, boutique et paiements, jusqu’à 50 produits, 3 mois de support, livré en 3 semaines
+• Business : 4 990 DH, jusqu’à 5 pages, design sur mesure, SEO complet et Google Analytics, 1 mois de support, livré en 2 semaines
+• E-commerce : 7 990 DH, jusqu’à 10 pages, boutique et paiements, jusqu’à 50 produits, 3 mois de support, livré en 3 semaines
 • Maintenance : dès 490 DH/mois
 Paiement 50 % à la commande, 50 % à la mise en ligne.
 
@@ -213,8 +213,8 @@ Sur cette chaîne : la création de site web, les boutiques en ligne, le réfé
 
 Les offres (prix fixe, aucun frais caché) :
 • Starter : 2 990 DH, site d’une page, livré en 5 jours
-• Business : 6 990 DH, jusqu’à 5 pages, SEO complet, en ligne en 2 semaines
-• E-commerce : 12 990 DH, boutique et paiement sécurisé, jusqu’à 50 produits, en ligne en 3 semaines
+• Business : 4 990 DH, jusqu’à 5 pages, SEO complet, en ligne en 2 semaines
+• E-commerce : 7 990 DH, boutique et paiement sécurisé, jusqu’à 50 produits, en ligne en 3 semaines
 • Maintenance : dès 490 DH/mois
 
 Devis gratuit et sans engagement, réponse sous 24 h :

@@ -3,7 +3,7 @@
 // Phones, touch screens and reduced motion: static object images with simple fades, same layout.
 import { SERVICES, servicePath as svcPath, serviceName } from './services.js?v=2026101801';
 
-const VERSION = '2026101801';
+const VERSION = '2026122101';
 const root = document.documentElement;
 const mq = (q) => window.matchMedia(q).matches;
 const REDUCE = mq('(prefers-reduced-motion: reduce)');
@@ -267,10 +267,6 @@ function watchActive(el) {
 
 async function initHomePage() {
   fades(homeEl);
-  // every section in 3D (x3d/depth.js): entrances from depth, scroll tilt, card tilt, floating workspace
-  import(`./depth.js?v=${VERSION}`).then((m) => {
-    if (current.type === 'home') pageCleanup.push(m.initDepth(homeEl, { full: FULL, reduce: REDUCE }));
-  }).catch(() => {});
   if (scene) {
     scene.setUi(heroEl.querySelector('.x-ring-ui'), heroEl.querySelector('.x-hero-copy'));
     scene.setDisc(heroEl.querySelector('.x-disc-body'));
@@ -335,7 +331,6 @@ function loadGsap() {
   if (REDUCE) return Promise.resolve(false);
   return Promise.all([
     loadScript(`/vendor/gsap.min.js?v=${VERSION}`).then(() => loadScript(`/vendor/ScrollTrigger.min.js?v=${VERSION}`)),
-    FULL ? loadScript(`/vendor/lenis.min.js?v=${VERSION}`) : Promise.resolve(),
   ]).then(() => {
     const { gsap, ScrollTrigger, Lenis } = window;
     gsap.registerPlugin(ScrollTrigger);
@@ -613,8 +608,6 @@ async function loadScene() {
 // ---------------------------------------------------------------------------
 initLangMenu();
 initMenu();
-// site-wide background (x3d/bg.js): aurora, rolling horizon grid, constellation; kept across page changes
-import(`./bg.js?v=${VERSION}`).then((m) => m.initBackground({ full: FULL, reduce: REDUCE })).catch(() => {});
 if (heroEl) ring = initRing(heroEl);
 // the light homepage has no scroll effects, so it skips GSAP entirely
 gsapReady = (FULL && current.type !== 'text') || current.type === 'service' ? loadGsap() : Promise.resolve(false);
