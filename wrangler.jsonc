@@ -16,8 +16,8 @@
     "html_handling": "auto-trailing-slash"
   },
   // Storage for the admin dashboard (/admin/): account, sessions and contact-form leads.
-  // No id needed: on the first deploy, Wrangler creates the namespace and links it.
-  "kv_namespaces": [{ "binding": "AUTH" }],
+  // Created by Wrangler on the first deploy (22 Dec 2026). The id is not secret.
+  "kv_namespaces": [{ "binding": "AUTH", "id": "aa1b3e281e944ded918497a56b4674fd" }],
   // Place ID of the AbacheDev Google Maps listing (not secret). The API key is a secret:
   // npx wrangler secret put GOOGLE_PLACES_KEY
   "vars": {
