@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://abachedev.com/</loc>
-    <lastmod>2026-10-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://abachedev.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://abachedev.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://abachedev.com/ar/"/>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://abachedev.com/en/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://abachedev.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://abachedev.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://abachedev.com/ar/"/>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://abachedev.com/ar/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://abachedev.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://abachedev.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://abachedev.com/ar/"/>
@@ -920,5 +920,49 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://abachedev.com/blog/creation-site-web-tetouan/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://abachedev.com/ar/blog/creation-site-web-tetouan/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abachedev.com/blog/creation-site-web-tetouan/"/>
+  </url>
+  <url>
+    <loc>https://abachedev.com/realisations/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://abachedev.com/realisations/khachija/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://abachedev.com/assets/clients/cover-khachija.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://abachedev.com/realisations/abolux/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://abachedev.com/assets/clients/cover-abolux.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://abachedev.com/realisations/cabinet-abache-sadik/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://abachedev.com/assets/clients/cover-avocat.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://abachedev.com/realisations/visa-abache/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://abachedev.com/assets/clients/cover-visaabache.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://abachedev.com/realisations/korapulse/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://abachedev.com/assets/clients/cover-korapulse.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://abachedev.com/realisations/bonluxe/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://abachedev.com/assets/clients/cover-bonluxe.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://abachedev.com/realisations/shophani/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://abachedev.com/assets/clients/cover-shophani.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://abachedev.com/realisations/waslagoo/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://abachedev.com/assets/clients/waslagoo.webp</image:loc></image:image>
   </url>
 </urlset>

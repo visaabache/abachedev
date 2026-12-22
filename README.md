@@ -195,3 +195,24 @@ Cloudflare Workers static assets, configured in `wrangler.jsonc`. `_headers` (se
 - **From your computer:** `npx wrangler login`, then `npx wrangler deploy`.
 - **Domain:** `abachedev.com` is registered at Namecheap with Cloudflare's nameservers. In the Worker, Settings → Domains & Routes → add `abachedev.com` and `www.abachedev.com`, and a Redirect Rule sends `www` to `abachedev.com`.
 - **Email:** Cloudflare Email Routing forwards `contact@abachedev.com` to your Gmail.
+
+## Admin dashboard (/admin/)
+
+Same schema as the KoraPulse admin: login page, secure session cookie, WordPress-style dashboard.
+Pages: Dashboard (lead counts, pipeline, links to Google tools), Leads (every contact-form message,
+with status, deal value, notes, WhatsApp reply and CSV export), SEO (checks every page of the sitemap),
+Portfolio (the case studies) and Settings (change the password).
+
+First time:
+1. `npx wrangler secret put ADMIN_PASSWORD` (choose a long password; the username is `admin`).
+2. `npx wrangler deploy`. The KV namespace `AUTH` has no id in wrangler.jsonc: Wrangler creates it on
+   the first deploy (choose "create a new namespace" if asked).
+3. Open https://abachedev.com/admin/ and set your own username and password in Settings.
+
+Forgot the password? Delete the `admin` key in the KV namespace (Cloudflare > Storage & Databases > KV)
+and log in with ADMIN_PASSWORD again. Code: worker/admin.js (server) and admin/ (pages).
+
+## Case studies (/realisations/)
+
+Edit tools/realisations/projects.py, then run `python3 tools/realisations/build.py` and add new
+pages to sitemap.xml.

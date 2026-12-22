@@ -1,5 +1,5 @@
 // Cloudflare Worker for abachedev.com: serves this folder as the website (static assets),
-// and runs worker/index.js only for /api/* (the Google reviews endpoint).
+// and runs worker/index.js for /api/* and the admin dashboard /admin/*.
 // Deploy: automatic. Cloudflare Workers Builds deploys every push to claude/website-creator-service-nw4d7c
 // (Settings > Builds in the dashboard). `npx wrangler deploy` still works by hand.
 // Files listed in .assetsignore are not uploaded as website files.
@@ -10,10 +10,13 @@
   "assets": {
     "directory": "./",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*"],
+    "run_worker_first": ["/api/*", "/admin", "/admin/*"],
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
   },
+  // Storage for the admin dashboard (/admin/): account, sessions and contact-form leads.
+  // No id needed: on the first deploy, Wrangler creates the namespace and links it.
+  "kv_namespaces": [{ "binding": "AUTH" }],
   // Place ID of the AbacheDev Google Maps listing (not secret). The API key is a secret:
   // npx wrangler secret put GOOGLE_PLACES_KEY
   "vars": {

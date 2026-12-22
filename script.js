@@ -365,6 +365,13 @@ if (form) form.addEventListener("submit", async (e) => {
   const data = Object.fromEntries(new FormData(form));
   const wa = waNumber(data.phone);
   data.whatsapp = wa ? `https://wa.me/${wa}` : "";
+  // copy for the AbacheDev dashboard (/admin/ > Leads); the form still goes to Formspree as before
+  fetch("/api/lead", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ ...data, language: LANG, page: location.href }),
+    keepalive: true,
+  }).catch(() => {});
 
   if (CONFIG.formEndpoint || CONFIG.sheetEndpoint) {
     const submit = form.querySelector('button[type="submit"]');
