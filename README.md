@@ -199,7 +199,8 @@ Cloudflare Workers static assets, configured in `wrangler.jsonc`. `_headers` (se
 ## Admin dashboard (/admin/)
 
 Same schema as the KoraPulse admin: login page, secure session cookie, WordPress-style dashboard.
-Pages: Dashboard (lead counts, pipeline, links to Google tools), Leads (every contact-form message,
+Pages: Posts (write and publish blog articles: they go live at /blog/<slug>/ at once, with no deploy,
+and are added to /blog/, sitemap.xml and the RSS feed; code in worker/posts.js), Dashboard (lead counts, pipeline, links to Google tools), Leads (every contact-form message,
 with status, deal value, notes, WhatsApp reply and CSV export), SEO (checks every page of the sitemap),
 Portfolio (the case studies) and Settings (change the password).
 

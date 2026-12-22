@@ -8,6 +8,8 @@
 // Forgot it? Delete the "admin" key in the KV namespace (Storage & Databases > KV)
 // and log in with ADMIN_PASSWORD again.
 
+import { adminPosts, adminMedia, getPost, renderPost } from './posts.js';
+
 const ITERATIONS = 100000;
 const MAX_FAILS = 10;            // wrong passwords allowed per IP address...
 const FAIL_WINDOW = 15 * 60;     // ...in this many seconds
@@ -25,7 +27,7 @@ const sha = async (s) => hex(await crypto.subtle.digest('SHA-256', enc.encode(s)
 const clip = (v, n) => String(v == null ? '' : v).replace(/\u0000/g, '').trim().slice(0, n);
 
 const SECURITY = {
-  'Content-Security-Policy': "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'",
+  'Content-Security-Policy': "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'",
   'X-Frame-Options': 'DENY',
   'X-Content-Type-Options': 'nosniff',
   'Referrer-Policy': 'same-origin',
@@ -218,6 +220,17 @@ export async function handleAdmin(request, env, url) {
 
   if (url.pathname === '/admin/api/me') return secure(json({ user: acc.user, changed: acc.secret == null ? acc.changed || null : null, usesSecret: acc.secret != null }));
   if (url.pathname === '/admin/api/leads') return secure(await adminLeads(request, env, url));
+  if (url.pathname === '/admin/api/posts') return secure(await adminPosts(request, env, url, json));
+  if (url.pathname === '/admin/api/media') return secure(await adminMedia(request, env, json));
+  // preview of a post (draft or published) as visitors will see it; never indexed, no analytics
+  const pv = /^\/admin\/preview\/([a-z0-9-]{1,80})$/.exec(url.pathname);
+  if (pv) {
+    const post = await getPost(env, pv[1]);
+    if (!post) return secure(page('Not found', 'This post does not exist (yet). Save it first.', 404));
+    const html = (await renderPost(env, url.origin, post, { preview: true })).replace(/<script src="\/gtm\.js[^>]*><\/script>\s*/g, '');
+    return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow', 'x-frame-options': 'DENY',
+      'content-security-policy': "default-src 'self'; script-src 'self' 'unsafe-hashes' 'sha256-MhtPZXr7+LpJUY5qtMutB+qWfQtMaPccfe7QXtCcEYc='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; object-src 'none'; base-uri 'self'" } });
+  }
 
   if (url.pathname === '/admin/api/password') {
     if (request.method !== 'POST') return secure(json({ error: 'Use POST.' }, 405));

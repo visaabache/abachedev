@@ -421,3 +421,24 @@ tr:hover .row-actions, tr:focus-within .row-actions { visibility: visible; }
 .funnel .bar-row { display: grid; grid-template-columns: 120px 1fr 40px; gap: 8px; align-items: center; margin: 6px 0; }
 .funnel .bar { height: 14px; background: var(--hl); border-radius: 2px; min-width: 2px; }
 .check-list li { margin: 6px 0; }
+
+/* Posts editor */
+.edit-cols { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 20px; align-items: start; }
+.title-input { width: 100%; font-size: 1.7em; padding: 6px 10px; border: 1px solid var(--border); background: #fff; }
+.permalink { margin: 8px 0 14px; color: var(--muted); } .permalink input { padding: 2px 6px; }
+.editor { background: #fff; border: 1px solid var(--border); }
+.editor-tools { display: flex; flex-wrap: wrap; gap: 2px; padding: 6px; border-bottom: 1px solid var(--border-soft); background: var(--stripe); position: sticky; top: 32px; z-index: 5; }
+.ed-btn { min-width: 32px; height: 30px; padding: 0 8px; border: 1px solid transparent; background: none; border-radius: 3px; cursor: pointer; display: inline-flex; align-items: center; }
+.ed-btn:hover { border-color: var(--border); background: #fff; }
+.ed-sep { width: 1px; background: var(--border-soft); margin: 4px 4px; }
+.ed-area { min-height: 420px; padding: 18px 22px; font: 16px/1.7 Georgia, serif; outline: none; }
+.ed-area h2 { font: 600 22px/1.3 -apple-system, "Segoe UI", sans-serif; margin: 22px 0 8px; } .ed-area h3 { font: 600 18px/1.3 -apple-system, "Segoe UI", sans-serif; margin: 18px 0 6px; }
+.ed-area p { margin: 0 0 12px; } .ed-area blockquote { border-left: 3px solid var(--hl); margin: 10px 0; padding: 2px 14px; color: #3c434a; }
+.ed-area img { max-width: 100%; height: auto; } .ed-area a { color: var(--hl); }
+.faq-row { border-bottom: 1px solid var(--border-soft); padding-bottom: 6px; margin-bottom: 8px; } .faq-row p { margin: 4px 0; }
+.serp { border: 1px solid var(--border-soft); padding: 10px 12px; margin: 10px 0; font-family: arial, sans-serif; }
+.serp-url { margin: 0; color: #4d5156; font-size: 12px; } .serp-title { margin: 2px 0; color: #1a0dab; font-size: 18px; line-height: 1.3; } .serp-desc { margin: 0; color: #4d5156; font-size: 13px; line-height: 1.5; }
+.seo-checks { list-style: none; padding: 0; margin: 8px 0 0; } .seo-checks li { margin: 5px 0; } .seo-checks li span { font-weight: 400; color: var(--text); }
+.postbox > h2 .button { font-weight: 400; }
+.mini-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+@media (max-width: 960px) { .edit-cols { grid-template-columns: 1fr; } }

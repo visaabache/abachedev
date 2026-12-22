@@ -11,6 +11,7 @@
 // Without them the API answers with an empty list and the reviews section stays hidden.
 
 import { handleAdmin, handleLead, sameOrigin } from './admin.js';
+import { handleBlog } from './posts.js';
 
 const LANGS = ['fr', 'en', 'ar'];
 const CACHE_OK = 12 * 3600; // seconds a good answer is kept
@@ -23,6 +24,7 @@ export default {
     if (url.pathname === '/api/reviews') return reviews(request, env, ctx, url);
     if (url.pathname === '/api/lead') return sameOrigin(request, url) ? handleLead(request, env) : new Response('Request refused.', { status: 403 });
     if (url.pathname === '/admin' || url.pathname.startsWith('/admin/')) return handleAdmin(request, env, url);
+    if (url.pathname.startsWith('/blog/') || url.pathname.startsWith('/blog-media/') || url.pathname === '/sitemap.xml') return handleBlog(request, env, url);
     return env.ASSETS.fetch(request);
   },
 };

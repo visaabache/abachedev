@@ -1,5 +1,6 @@
 // Cloudflare Worker for abachedev.com: serves this folder as the website (static assets),
-// and runs worker/index.js for /api/* and the admin dashboard /admin/*.
+// and runs worker/index.js for /api/*, the admin dashboard /admin/*, and the blog (posts written
+// in the dashboard are served from KV next to the static articles, see worker/posts.js).
 // Deploy: automatic. Cloudflare Workers Builds deploys every push to claude/website-creator-service-nw4d7c
 // (Settings > Builds in the dashboard). `npx wrangler deploy` still works by hand.
 // Files listed in .assetsignore are not uploaded as website files.
@@ -10,7 +11,7 @@
   "assets": {
     "directory": "./",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*", "/admin", "/admin/*"],
+    "run_worker_first": ["/api/*", "/admin", "/admin/*", "/blog/*", "/blog-media/*", "/sitemap.xml"],
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
   },

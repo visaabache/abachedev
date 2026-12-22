@@ -707,3 +707,5 @@ html.x-full .d3-sec > .container { transform: none !important; }
 .cs-card .cs-card-more { margin-top: auto; font-weight: 600; }
 .x-clients-more { margin-top: 28px; text-align: center; }
 @media (max-width: 700px) { .cs-facts { grid-template-columns: 1fr 1fr; } }
+.cs-cover + .b-toc { margin-top: 28px; }
+.t-body img { max-width: 100%; height: auto; border-radius: 8px; margin: 8px 0 16px; }
