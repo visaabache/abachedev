@@ -224,3 +224,11 @@ The "How it works" steps, the FAQ (also published as FAQPage structured data) an
 links on the 18 service pages come from tools/seo-content/services.py. Edit that file, then run
 `python3 tools/seo-content/apply.py`: it replaces the block between the `<!-- seo:more -->` markers,
 so it is safe to run again.
+
+## Cookie consent (Google Consent Mode v2)
+
+gtm.js sets the consent defaults before Google Tag Manager loads: analytics and ad cookies are
+denied for visitors Google locates in the EEA, the UK or Switzerland, and granted elsewhere.
+script.js (consentBanner) shows the FR/EN/AR banner to visitors whose device uses a European
+time zone; their choice is saved in localStorage "cookie-consent" and sent as a consent update.
+The "Manage my cookies" button on the privacy pages (data-consent-open) reopens it.

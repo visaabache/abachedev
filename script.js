@@ -35,6 +35,11 @@ const STRINGS = {
     suggest: "This site is also available in English.",
     suggestCta: "View in English",
     suggestClose: "Close",
+    consentText: "We use Google Analytics and Google Ads cookies to measure traffic and how well our ads work.",
+    consentMore: "Learn more",
+    consentAccept: "Accept",
+    consentDecline: "Decline",
+    consentPrivacy: "/en/privacy/#cookies",
   },
   fr: {
     words: ["clients.", "ventes.", "résultats.", "contacts.", "opportunités."],
@@ -54,6 +59,11 @@ const STRINGS = {
     suggest: "Ce site existe aussi en français.",
     suggestCta: "Voir en français",
     suggestClose: "Fermer",
+    consentText: "Nous utilisons des cookies Google Analytics et Google Ads pour mesurer l’audience du site et l’efficacité de nos annonces.",
+    consentMore: "En savoir plus",
+    consentAccept: "Accepter",
+    consentDecline: "Refuser",
+    consentPrivacy: "/confidentialite/#cookies",
   },
   ar: {
     words: ["المزيد من العملاء.", "مبيعات أكثر.", "فرصًا جديدة.", "اهتمامًا أكبر.", "نموًا مستمرًا."],
@@ -73,6 +83,11 @@ const STRINGS = {
     suggest: "هذا الموقع متوفر أيضًا باللغة العربية.",
     suggestCta: "تصفّح بالعربية",
     suggestClose: "إغلاق",
+    consentText: "نستعمل ملفات تعريف الارتباط من \u2066Google Analytics\u2069 و \u2066Google Ads\u2069 لقياس زيارات الموقع وفعالية إعلاناتنا.",
+    consentMore: "اعرف المزيد",
+    consentAccept: "قبول",
+    consentDecline: "رفض",
+    consentPrivacy: "/ar/privacy/#cookies",
   },
 };
 const PAGE_LANG = document.documentElement.lang.slice(0, 2);
@@ -551,6 +566,59 @@ if (form) form.addEventListener("submit", async (e) => {
   });
 })();
 
+// Cookie banner (Google Consent Mode v2, defaults in gtm.js). Shown to visitors whose device is set to a
+// European time zone, until they choose; the choice is kept in localStorage "cookie-consent".
+// Any element with data-consent-open (privacy pages) opens it again.
+(function consentBanner() {
+  const KEY = "cookie-consent";
+  const gtag = function () { (window.dataLayer = window.dataLayer || []).push(arguments); };
+  let saved = null;
+  try { saved = localStorage.getItem(KEY); } catch {}
+  let tz = "";
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch {}
+  const european = /^Europe\//.test(tz) || /^Atlantic\/(Canary|Madeira|Azores|Reykjavik|Faroe)$/.test(tz) || /^Asia\/(Nicosia|Famagusta)$/.test(tz);
+  let box = null;
+
+  function choose(value) {
+    try { localStorage.setItem(KEY, value); } catch {}
+    gtag("consent", "update", { ad_storage: value, analytics_storage: value, ad_user_data: value, ad_personalization: value });
+    box.hidden = true;
+    document.dispatchEvent(new Event("consent-closed"));
+  }
+  function show() {
+    if (!box) {
+      box = document.createElement("div");
+      box.className = "consent";
+      box.setAttribute("role", "region");
+      box.setAttribute("aria-label", "Cookies");
+      const text = document.createElement("p");
+      text.textContent = T.consentText + " ";
+      const more = document.createElement("a");
+      more.href = T.consentPrivacy;
+      more.textContent = T.consentMore;
+      text.append(more);
+      const actions = document.createElement("div");
+      actions.className = "consent-actions";
+      const decline = document.createElement("button");
+      decline.type = "button";
+      decline.className = "btn btn-small";
+      decline.textContent = T.consentDecline;
+      decline.addEventListener("click", () => choose("denied"));
+      const accept = document.createElement("button");
+      accept.type = "button";
+      accept.className = "btn btn-small";
+      accept.textContent = T.consentAccept;
+      accept.addEventListener("click", () => choose("granted"));
+      actions.append(decline, accept);
+      box.append(text, actions);
+      document.body.append(box);
+    }
+    box.hidden = false;
+  }
+  document.querySelectorAll("[data-consent-open]").forEach((el) => el.addEventListener("click", show));
+  if (!saved && european) show();
+})();
+
 // Suggest another language version when the visitor's browser prefers it
 (function langSuggest() {
   const bar = document.getElementById("lang-suggest");
@@ -603,7 +671,12 @@ if (form) form.addEventListener("submit", async (e) => {
   });
   inner.append(text, cta, close);
   bar.replaceChildren(inner);
-  bar.hidden = false;
+  // Never stack on top of the cookie banner: wait until the visitor has answered it
+  if (document.querySelector(".consent:not([hidden])")) {
+    document.addEventListener("consent-closed", () => { bar.hidden = false; }, { once: true });
+  } else {
+    bar.hidden = false;
+  }
 })();
 
 // Google Maps on the contact section: the map only loads when the visitor asks for it

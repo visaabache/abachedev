@@ -555,3 +555,16 @@ html[lang="ar"] .lead { line-height: 1.8; }
   .wa-toggle { width: 56px; height: 56px; }
   .wa-tip { display: none; }
 }
+
+/* ---------- Cookie banner (script.js consentBanner) ---------- */
+.consent {
+  position: fixed; inset-inline-start: 20px; bottom: 20px; z-index: 96; width: min(420px, calc(100vw - 110px));
+  background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 10px;
+  padding: 16px; box-shadow: var(--shadow); font-size: .9rem; line-height: 1.5;
+}
+.consent[hidden] { display: none; }
+.consent p { margin: 0 0 12px; }
+.consent p a { text-decoration: underline; text-underline-offset: 3px; }
+.consent-actions { display: flex; gap: 10px; }
+.consent-actions .btn { flex: 1; color: #fff; }
+@media (max-width: 760px) { .consent { inset-inline-start: 12px; bottom: 12px; width: calc(100vw - 100px); } }
