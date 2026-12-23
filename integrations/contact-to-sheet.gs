@@ -139,12 +139,12 @@ function sendThankYou(email, lang, data, phone) {
           lines.map(l => '<p style="margin:0 0 14px;">' + escapeHtml(l) + '</p>').join('') +
           '<p style="margin:18px 0;"><a href="' + waLink + '" style="display:inline-block;background:#075e54;color:#ffffff;text-decoration:none;font-weight:bold;padding:12px 22px;border-radius:999px;">' +
             escapeHtml(t.button) + '</a></p>' +
-          '<p style="margin:0;color:#5b6475;">' + escapeHtml(t.signoff) + '<br><strong style="color:#0f172a;">Abache — AbacheDev</strong><br>' +
+          '<p style="margin:0;color:#5b6475;">' + escapeHtml(t.signoff) + '<br><strong style="color:#0f172a;">' + escapeHtml(t.team) + '</strong><br>' +
             '<a href="' + siteUrl + '" style="color:#4f46e5;">abachedev.com</a> · <span dir="ltr">' + OWNER_WHATSAPP_DISPLAY + '</span></p>' +
         '</td></tr>' +
       '</table>' +
     '</div>';
-  const textBody = lines.join('\n\n') + '\n\n' + t.button + t.colon + waLink + '\n\n' + t.signoff + '\nAbache — AbacheDev\n' + siteUrl + '\nWhatsApp' + t.colon + OWNER_WHATSAPP_DISPLAY;
+  const textBody = lines.join('\n\n') + '\n\n' + t.button + t.colon + waLink + '\n\n' + t.signoff + '\n' + t.team + '\n' + siteUrl + '\nWhatsApp' + t.colon + OWNER_WHATSAPP_DISPLAY;
 
   MailApp.sendEmail({ to: email, subject: t.subject, body: textBody, htmlBody: htmlBody, name: 'AbacheDev' });
   cache.put(key, '1', 6 * 60 * 60);
@@ -164,6 +164,7 @@ const TEXT = {
     colon: ' : ',
     waText: 'Bonjour AbacheDev ! Je viens de vous écrire via le formulaire de votre site.',
     signoff: 'À très vite,',
+    team: 'L’équipe AbacheDev',
   },
   en: {
     subject: 'Thanks for your message — AbacheDev',
@@ -176,6 +177,7 @@ const TEXT = {
     colon: ': ',
     waText: 'Hi AbacheDev! I just sent you a message through your website form.',
     signoff: 'Talk soon,',
+    team: 'The AbacheDev team',
   },
   ar: {
     subject: 'شكرًا على رسالتك — AbacheDev',
@@ -188,6 +190,7 @@ const TEXT = {
     colon: ': ',
     waText: 'مرحبًا AbacheDev! أرسلتُ إليك للتوّ رسالة عبر نموذج موقعك.',
     signoff: 'إلى اللقاء قريبًا،',
+    team: 'فريق AbacheDev',
   },
 };
 
@@ -235,7 +238,7 @@ function safeName(v) {
   return (s.length > 40 ? s.slice(0, 41).replace(/\s+\S*$/, '') : s).slice(0, 40);  // cut at a word boundary
 }
 
-// "abache abdelilah" → "Abache Abdelilah" (only when typed all in lowercase)
+// "karim benali" → "Karim Benali" (only when typed all in lowercase)
 function niceName(s) {
   return s && s === s.toLowerCase() ? s.replace(/(^|[\s'’-])(\p{Ll})/gu, (m, a, b) => a + b.toUpperCase()) : s;
 }
