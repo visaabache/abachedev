@@ -3,7 +3,7 @@
 PROJECTS = [
  dict(slug='khachija', name='Khachija', host='khachija-shop.de', url='https://khachija-shop.de/', img='cover-khachija.webp',
   tag='Boutique en ligne · Cosmétiques naturels · Allemagne', year='2026',
-  title='Khachija : boutique en ligne de cosmétiques marocains pour l’Allemagne',
+  title='Khachija : boutique en ligne de cosmétiques marocains (Allemagne)',
   desc='Étude de cas : boutique e-commerce en allemand, anglais et arabe pour des cosmétiques naturels marocains, avec PayPal, virement, DHL et pages légales allemandes.',
   lead='Une boutique en ligne premium pour vendre en Allemagne des cosmétiques naturels fabriqués par des coopératives de femmes au Maroc, expédiés depuis Hambourg.',
   context='Le client vendait déjà ses produits (savon noir, henné, huiles pressées à froid, masques) mais avait besoin d’une vraie boutique adaptée au marché allemand : langue allemande, prix en euros, paiements utilisés en Allemagne et obligations légales du commerce en ligne.',

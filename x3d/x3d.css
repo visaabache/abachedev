@@ -709,3 +709,10 @@ html.x-full .d3-sec > .container { transform: none !important; }
 @media (max-width: 700px) { .cs-facts { grid-template-columns: 1fr 1fr; } }
 .cs-cover + .b-toc { margin-top: 28px; }
 .t-body img { max-width: 100%; height: auto; border-radius: 8px; margin: 8px 0 16px; }
+
+/* Service pages: "How it works" + FAQ block (tools/seo-content) */
+.s-more .b-faq:first-of-type { border-top: 1px solid var(--line); }
+body.x3d .s-more .b-faq p { margin: 10px 0 4px; max-width: none; }
+body.x3d .s-more .s-read { margin: 26px 0 0; max-width: none; }
+.s-read span { font-weight: 700; }
+.s-read a { text-decoration: underline; text-underline-offset: 3px; }

@@ -217,3 +217,10 @@ and log in with ADMIN_PASSWORD again. Code: worker/admin.js (server) and admin/ 
 
 Edit tools/realisations/projects.py, then run `python3 tools/realisations/build.py` and add new
 pages to sitemap.xml.
+
+## Service pages: steps and FAQ
+
+The "How it works" steps, the FAQ (also published as FAQPage structured data) and the "Read next"
+links on the 18 service pages come from tools/seo-content/services.py. Edit that file, then run
+`python3 tools/seo-content/apply.py`: it replaces the block between the `<!-- seo:more -->` markers,
+so it is safe to run again.
