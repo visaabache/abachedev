@@ -148,6 +148,8 @@ Vous voulez voir la maquette du vôtre ? Écrivez « SITE » sur WhatsApp : +212
 
 ## Stories
 
+Placez l’autocollant en bas de l’image, sur le socle, pour ne cacher ni le titre ni l’écran.
+
 | Jour | Fichier | Autocollant à ajouter |
 | --- | --- | --- |
 | Lun 28 déc. | `stories/01-khachija.jpg` | Lien vers khachija-shop.de |
@@ -187,4 +189,4 @@ Bonjour, merci de nous suivre ! Nous créons des sites pour des [salons / cabine
 
 ## Crédits
 
-Décors 3D réalisés pour AbacheDev. Photos des sites « concept » : Unsplash. Les tarifs visibles sur le site du salon sont des exemples.
+Décors 3D réalisés pour AbacheDev. Photos des sites « concept » : Unsplash. Les tarifs visibles sur le site du salon sont des exemples. Voix : voix de synthèse ElevenLabs. Musique : ElevenLabs Music, générée pour ces vidéos.
