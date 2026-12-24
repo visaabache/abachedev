@@ -146,6 +146,24 @@ Vous voulez voir la maquette du vôtre ? Écrivez « SITE » sur WhatsApp : +212
 #webdesign #maquette #creationsiteweb #uidesign #maroc
 ```
 
+### En réserve · Reel « Cette boutique, c’est nous » (Khachija)
+
+À publier à partir du 7 janvier, pour laisser deux semaines entre les deux Reels Khachija. Accord de Khachija nécessaire. Couverture : `couvertures/reel-5-khachija-cest-nous.jpg`.
+
+```
+Cette boutique, c’est nous qui l’avons créée.
+
+Khachija vend des cosmétiques marocains en Allemagne. Sur son site :
+
+• des rayons qui défilent, sur ordinateur comme sur téléphone
+• trois langues : allemand, anglais et arabe
+• le paiement par PayPal, par virement ou à la livraison
+
+Et la vôtre ? Écrivez « BOUTIQUE » sur WhatsApp : +212 677-047171. Devis gratuit, réponse sous 24 h.
+
+#boutiqueenligne #ecommercemaroc #creationsiteweb #webdesign #madeinmorocco
+```
+
 ## Stories
 
 Placez l’autocollant en bas de l’image, sur le socle, pour ne cacher ni le titre ni l’écran.
