@@ -1,17 +1,17 @@
-# Instagram, 2 semaines : du 28 décembre 2026 au 9 janvier 2027
+# Instagram, 2 semaines : du 24 décembre 2026 au 5 janvier 2027
 
 8 publications : 4 Reels et 4 carrousels, plus 4 stories. Les Reels (MP4) sont trop lourds pour le dépôt : gardez-les avec vos autres vidéos.
 
 | Jour | Heure | Format | Sujet | Mot-clé |
 | --- | --- | --- | --- | --- |
-| Lun 28 déc. | 20 h | Reel `reel-1-khachija.mp4` | Étude de cas Khachija | BOUTIQUE |
-| Mar 29 déc. | 20 h | Carrousel `dentiste/` (7) | 5 choses que les patients cherchent | DENTISTE |
-| Jeu 31 déc. | 13 h | Carrousel `shophani/` (6) | Vendre sans carte bancaire | BOUTIQUE |
-| Sam 2 janv. | 20 h | Carrousel `starter/` (5) | Un site en 5 jours, 2 990 DH | SITE |
-| Lun 4 janv. | 20 h | Reel `reel-2-test-salon.mp4` | Le test du téléphone | SALON |
-| Mar 5 janv. | 20 h | Carrousel `salon/` (6) | Instagram et Google | SALON |
-| Jeu 7 janv. | 20 h | Reel `reel-3-bonluxe.mp4` | Étude de cas BonLuxe | BOUTIQUE |
-| Sam 9 janv. | 20 h | Reel `reel-4-coulisses.mp4` | De la maquette au site | SITE |
+| Jeu 24 déc. | 20 h | Reel `reel-1-khachija.mp4` | Étude de cas Khachija | BOUTIQUE |
+| Ven 25 déc. | 20 h | Carrousel `dentiste/` (7) | 5 choses que les patients cherchent | DENTISTE |
+| Dim 27 déc. | 20 h | Carrousel `shophani/` (6) | Vendre sans carte bancaire | BOUTIQUE |
+| Mar 29 déc. | 20 h | Carrousel `starter/` (5) | Un site en 5 jours, 2 990 DH | SITE |
+| Jeu 31 déc. | 13 h | Reel `reel-2-test-salon.mp4` | Le test du téléphone | SALON |
+| Ven 1er janv. | 20 h | Carrousel `salon/` (6) | Instagram et Google | SALON |
+| Dim 3 janv. | 20 h | Reel `reel-3-bonluxe.mp4` | Étude de cas BonLuxe | BOUTIQUE |
+| Mar 5 janv. | 20 h | Reel `reel-4-coulisses.mp4` | De la maquette au site | SITE |
 
 Avant de publier :
 
@@ -22,7 +22,7 @@ Avant de publier :
 
 ## Légendes
 
-### Lun 28 déc. · Reel Khachija
+### Jeu 24 déc. · Reel Khachija
 
 ```
 Du savon noir marocain, vendu en Allemagne.
@@ -39,7 +39,7 @@ Vous fabriquez ou vendez un produit marocain ? Écrivez « BOUTIQUE » sur Whats
 #boutiqueenligne #ecommercemaroc #cosmetiquesnaturels #madeinmorocco #creationsiteweb
 ```
 
-### Mar 29 déc. · Carrousel dentiste
+### Ven 25 déc. · Carrousel dentiste
 
 ```
 Un patient qui cherche un dentiste veut cinq réponses, vite :
@@ -57,7 +57,7 @@ Enregistrez ce post pour vérifier votre site. Et si vous n’en avez pas encore
 #dentistemaroc #cabinetdentaire #dentistecasablanca #dentisterabat #creationsiteweb
 ```
 
-### Jeu 31 déc. · Carrousel Shophani
+### Dim 27 déc. · Carrousel Shophani
 
 ```
 Vos clients n’ont pas de carte bancaire, ou préfèrent ne pas l’utiliser en ligne ? Ils peuvent quand même commander.
@@ -73,7 +73,7 @@ Une boutique en ligne démarre à 7 990 DH. Écrivez « BOUTIQUE » sur WhatsApp
 #ecommercemaroc #paiementalalivraison #boutiqueenligne #vendreenligne #maroc
 ```
 
-### Sam 2 janv. · Carrousel Starter
+### Mar 29 déc. · Carrousel Starter
 
 ```
 Votre commerce en ligne dès la première semaine de l’année.
@@ -92,7 +92,7 @@ Vous payez la moitié à la commande et l’autre moitié à la mise en ligne, q
 #siteweb #creationsitewebmaroc #entrepreneurmaroc #pmemaroc #commercelocal
 ```
 
-### Lun 4 janv. · Reel test du téléphone
+### Jeu 31 déc. · Reel test du téléphone
 
 ```
 Faites le test maintenant, avec votre propre téléphone. Ouvrez le site de votre salon et répondez à trois questions :
@@ -108,7 +108,7 @@ Pour un site qui coche les trois, écrivez « SALON » sur WhatsApp : +212 677-0
 #salondecoiffure #salondebeaute #institutdebeaute #coiffurecasablanca #creationsiteweb
 ```
 
-### Mar 5 janv. · Carrousel salon
+### Ven 1er janv. · Carrousel salon
 
 ```
 Votre compte Instagram plaît à celles qui vous suivent déjà. Mais une cliente qui cherche « coiffeur près de moi » passe par Google.
@@ -120,7 +120,7 @@ Avec un site, elle trouve vos tarifs, vos photos et votre adresse, puis réserve
 #salondebeautemaroc #coiffeurmaroc #onglerie #spamarrakech #creationsiteweb
 ```
 
-### Jeu 7 janv. · Reel BonLuxe
+### Dim 3 janv. · Reel BonLuxe
 
 ```
 Une boutique en ligne peut-elle avoir l’air luxueuse ?
@@ -134,7 +134,7 @@ Quelle image voulez-vous donner à votre boutique ? Écrivez « BOUTIQUE » sur 
 #boutiqueenligne #ecommercemaroc #webdesign #identitevisuelle #maroc
 ```
 
-### Sam 9 janv. · Reel coulisses
+### Mar 5 janv. · Reel coulisses
 
 ```
 Avant de coder, on dessine.
@@ -152,10 +152,10 @@ Placez l’autocollant en bas de l’image, sur le socle, pour ne cacher ni le t
 
 | Jour | Fichier | Autocollant à ajouter |
 | --- | --- | --- |
-| Lun 28 déc. | `stories/01-khachija.jpg` | Lien vers khachija-shop.de |
-| Mer 30 déc. | `stories/02-sondage.jpg` | Sondage : « Oui » / « Pas encore » |
-| Mer 6 janv. | `stories/03-test.jpg` | Question : « Collez le lien de votre site » |
-| Ven 8 janv. | `stories/04-devis.jpg` | Lien vers wa.me/212677047171 |
+| Jeu 24 déc. | `stories/01-khachija.jpg` | Lien vers khachija-shop.de |
+| Sam 26 déc. | `stories/02-sondage.jpg` | Sondage : « Oui » / « Pas encore » |
+| Sam 2 janv. | `stories/03-test.jpg` | Question : « Collez le lien de votre site » |
+| Lun 4 janv. | `stories/04-devis.jpg` | Lien vers wa.me/212677047171 |
 
 ## Réponses aux messages
 
