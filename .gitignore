@@ -3,3 +3,6 @@ tools/fonts/
 .wrangler/
 .dev.vars
 __pycache__/
+
+# Fiverr portfolio captures (rebuilt with tools/fiverr/portfolio-capture.mjs)
+tools/fiverr/portfolio/

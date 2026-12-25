@@ -6,9 +6,13 @@ Two gigs, in English and French, ready to paste.
 | --- | --- |
 | `gig-1-multilingual-website.md` | Gig 1: Arabic, French and English websites (EN + FR) |
 | `gig-2-online-store.md` | Gig 2: online stores (EN + FR) |
+| `portfolio.md` | Title, industry and description for each portfolio project (EN) |
+| `portfolio/` | Portfolio images, up to 3 per project, 2560×1538 |
 | `images/` | 3 images per gig and per language, 2560×1538 (Fiverr's recommended 1280×769 shape, at double size) |
 
 To refresh the site captures: `node tools/fiverr/capture.mjs`. To rebuild the images: `node tools/fiverr/build.mjs`.
+
+Portfolio images: run `node tools/fiverr/portfolio-capture.mjs`, then `node tools/fiverr/portfolio-build.mjs`. The captures are not kept in git.
 
 ## Publishing order
 1. Complete your seller profile: photo, short bio, languages (Arabic, French, English).
