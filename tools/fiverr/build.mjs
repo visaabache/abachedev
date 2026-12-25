@@ -6,17 +6,9 @@ const root = new URL('../../', import.meta.url);
 const out = new URL('marketing/fiverr/images/', root);
 mkdirSync(out, { recursive: true });
 const b64 = (p) => readFileSync(new URL(p, root)).toString('base64');
-// Areas of the 1200x630 covers without address bars, phone numbers or chat buttons: x, y, w, h
-const crops = {
-  abolux: [70, 122, 806, 440], avocat: [70, 174, 800, 392],
-  khachija: [72, 166, 806, 420], shophani: [72, 122, 798, 480],
-};
-const shot = (name, x, y, w, h) => {
-  const [cx, cy, cw, ch] = crops[name];
-  const s = Math.max(w / cw, h / ch);
-  const right = name === 'avocat' ? cw * s - w : 0; // keep the Arabic side visible
-  return `<div class="shot" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background-image:url(data:image/webp;base64,${b64(`assets/clients/cover-${name}.webp`)});background-size:${1200 * s}px ${630 * s}px;background-position:${-cx * s - right}px ${-cy * s}px"></div>`;
-};
+// Captures are 1360x850 (see capture.mjs). `top` is where the crop starts.
+const shot = (name, top, x, y, w, h) =>
+  `<div class="shot" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background-image:url(data:image/jpeg;base64,${b64(`tools/fiverr/sources/${name}.jpg`)});background-size:${w}px auto;background-position:0 ${(-top * w) / 1360}px"></div>`;
 const logo = `<img class="logo" src="data:image/svg+xml;base64,${b64('assets/logo-mark.svg')}">`;
 const text = (h, p, w = 470) => `<div class="text" style="width:${w}px"><h1>${h}</h1><p>${p}</p></div>`;
 const list = (items) => `<ol>${items.map(([a, b]) => `<li><b>${a}</b><span>${b}</span></li>`).join('')}</ol>`;
@@ -48,11 +40,11 @@ const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1280, height: 769 }, deviceScaleFactor: 2 });
 for (const [lang, t] of Object.entries(T)) {
   const pages = {
-    'gig-1-image-1': text(...t.a1) + shot('khachija', 596, 44, 636, 330) + shot('avocat', 596, 394, 636, 330),
-    'gig-1-image-2': text(...t.a2) + shot('avocat', 556, 204, 676, 360),
+    'gig-1-image-1': text(...t.a1) + shot('abolux-ar', 379, 596, 38, 636, 220) + shot('abolux-fr', 379, 596, 274, 636, 220) + shot('abolux-en', 379, 596, 510, 636, 220),
+    'gig-1-image-2': text(...t.a2) + shot('avocat', 0, 556, 178, 676, 413),
     'gig-1-image-3': text(t.a3[0], t.a3[1]) + list(t.a3[2]),
-    'gig-2-image-1': text(...t.b1) + shot('abolux', 596, 44, 636, 330) + shot('shophani', 596, 394, 636, 330),
-    'gig-2-image-2': text(...t.b2) + shot('khachija', 556, 160, 676, 448),
+    'gig-2-image-1': text(...t.b1) + shot('bonluxe-ar', 145, 596, 44, 636, 330) + shot(`abolux-${lang}`, 120, 596, 394, 636, 330),
+    'gig-2-image-2': text(...t.b2) + shot('khachija', 0, 556, 173, 676, 422),
     'gig-2-image-3': text(t.b3[0], t.b3[1]) + list(t.b3[2]),
   };
   for (const [name, body] of Object.entries(pages)) {

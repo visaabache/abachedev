@@ -8,7 +8,7 @@ Two gigs, in English and French, ready to paste.
 | `gig-2-online-store.md` | Gig 2: online stores (EN + FR) |
 | `images/` | 3 images per gig and per language, 2560×1538 (Fiverr's recommended 1280×769 shape, at double size) |
 
-To rebuild the images: `node tools/fiverr/build.mjs`.
+To refresh the site captures: `node tools/fiverr/capture.mjs`. To rebuild the images: `node tools/fiverr/build.mjs`.
 
 ## Publishing order
 1. Complete your seller profile: photo, short bio, languages (Arabic, French, English).
