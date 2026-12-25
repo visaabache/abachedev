@@ -21,6 +21,7 @@ WHAT YOU GET
 - Up to 10 pages and 50 products added for you
 - Up to three languages, with right-to-left Arabic
 - Payments suited to your country: card, bank transfer or cash on delivery, depending on availability
+- Prices shown in the visitor's currency, based on their country
 - Delivery fees by area
 - Advanced SEO, so Google can find your products
 - A full test order before launch
@@ -39,6 +40,7 @@ Please message me before ordering with what you sell, the countries you deliver 
 | Pages | Up to 10 |
 | Products | Up to 50 |
 | Languages | Up to 3 |
+| Automatic currency | Yes |
 | Support | 3 months |
 
 Extras to add: maintenance ($49 a month on abachedev.com), more products, one more language (set your own price).
@@ -53,6 +55,8 @@ Extras to add: maintenance ($49 a month on abachedev.com), more products, one mo
 - A: Yes. It can be ready on launch day, alongside other payment methods available to your business.
 - Q: Are Shopify, hosting and domain fees included?
 - A: No. You pay those directly to the provider, in your own name. I help you choose and set them up.
+- Q: Will customers pay in their own currency?
+- A: Prices are displayed in their currency. The currency they are charged in depends on your payment provider, and I confirm it with you before launch.
 - Q: What if I have more than 50 products?
 - A: You can add more yourself after the training, or I can send you a custom offer to import your full catalogue.
 - Q: Can I sell to another country?
@@ -85,6 +89,7 @@ CE QUE VOUS RECEVEZ
 - Jusqu'à 10 pages et 50 produits ajoutés pour vous
 - Jusqu'à trois langues, avec l'arabe de droite à gauche
 - Des paiements adaptés à votre pays : carte, virement ou paiement à la livraison, selon disponibilité
+- Des prix dans la devise du visiteur, selon son pays
 - Frais de livraison par zone
 - SEO avancé, pour que Google trouve vos produits
 - Une commande test complète avant l'ouverture
@@ -105,6 +110,8 @@ Je travaille avec Shopify, WooCommerce ou du sur mesure, selon votre budget, vos
 - A: Oui, dès l'ouverture, avec les autres moyens de paiement disponibles pour votre entreprise.
 - Q: Shopify, hébergement et domaine sont-ils inclus ?
 - A: Non. Vous les payez directement au fournisseur, à votre nom. Je vous aide à les choisir et à les configurer.
+- Q: Les clients paient-ils dans leur propre devise ?
+- A: Les prix s'affichent dans leur devise. La devise du paiement dépend de votre prestataire de paiement : je la confirme avec vous avant l'ouverture.
 - Q: Et si j'ai plus de 50 produits ?
 - A: Vous pouvez en ajouter vous-même après la formation, ou je vous envoie une offre sur mesure pour importer tout le catalogue.
 - Q: Puis-je vendre dans un autre pays ?

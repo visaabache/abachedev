@@ -20,6 +20,7 @@ WHAT YOU GET
 - Pages tested on phone, tablet and desktop
 - On-page SEO, so Google can find and index your site
 - A contact form
+- Prices shown in the visitor's currency, if your site has prices (Business and E-commerce)
 - A short walkthrough so you can edit text and images yourself
 
 HOW IT WORKS
@@ -39,6 +40,7 @@ Please message me before ordering with your business type, the languages you nee
 | Delivery | 5 days | 14 days | 21 days |
 | Pages | 1 | Up to 5 | Up to 10 |
 | Languages | 1 | 2 | 3 |
+| Automatic currency | — | Yes, if the site shows prices | Yes |
 | Products | — | — | Up to 50 |
 | SEO | Basic | Full + Google Analytics | Advanced |
 | Support | — | 1 month | 3 months |
@@ -88,6 +90,7 @@ CE QUE VOUS RECEVEZ
 - Des pages testées sur mobile, tablette et ordinateur
 - Le référencement on-page, pour que Google trouve votre site
 - Un formulaire de contact
+- Des prix dans la devise du visiteur, si votre site en affiche (Business et E-commerce)
 - Une courte prise en main pour modifier textes et images
 
 COMMENT ÇA MARCHE
