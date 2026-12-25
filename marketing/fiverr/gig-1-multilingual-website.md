@@ -36,7 +36,7 @@ Please message me before ordering with your business type, the languages you nee
 ### Packages
 | | Starter | Business | E-commerce |
 | --- | --- | --- | --- |
-| Price | $299 | $499 | $799 |
+| Price | $300 | $500 | $800 |
 | Delivery | 5 days | 14 days | 21 days |
 | Pages | 1 | Up to 5 | Up to 10 |
 | Languages | 1 | 2 | 3 |

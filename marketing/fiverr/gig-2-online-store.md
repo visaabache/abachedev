@@ -35,7 +35,7 @@ Please message me before ordering with what you sell, the countries you deliver 
 ### Packages
 | | Online store |
 | --- | --- |
-| Price | $799 |
+| Price | $800 |
 | Delivery | 21 days |
 | Pages | Up to 10 |
 | Products | Up to 50 |
@@ -43,7 +43,7 @@ Please message me before ordering with what you sell, the countries you deliver 
 | Automatic currency | Yes |
 | Support | 3 months |
 
-Extras to add: maintenance ($49 a month on abachedev.com), more products, one more language (set your own price).
+Extras to add: maintenance ($49 a month on abachedev.com, so $50 here), more products, one more language (set your own price).
 
 ### Package text
 - Complete store: up to 10 pages, 50 products and 3 languages, payments and advanced SEO.

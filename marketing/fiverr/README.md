@@ -18,7 +18,8 @@ To refresh the site captures: `node tools/fiverr/capture.mjs`. To rebuild the im
 
 ## Check before publishing
 - **Limits:** description (1,200 characters), 5 tags and 3 images come from Fiverr's help center. Title (80), tag length (20), FAQ (70 / 300) and package text (100) come from third-party guides: the gig form has the final word.
-- **Commission:** 20% is assumed, not confirmed. At 20%, $299 / $499 / $799 leaves about $239 / $399 / $639, before withdrawal fees.
+- **Prices:** Fiverr only accepts multiples of $5, so $300 / $500 / $800 instead of the $299 / $499 / $799 on abachedev.com.
+- **Commission:** 20% is assumed, not confirmed. At 20%, that leaves about $240 / $400 / $640, before withdrawal fees.
 - **Languages per package:** Starter 1, Business 2, E-commerce 3 (confirmed). Same as the price cards on abachedev.com.
 - **Automatic currency:** included from Business up, as on abachedev.com. It changes the prices displayed, not necessarily the currency charged.
 - **Contact details:** no WhatsApp, email or web address in the text or images. Keep it that way.
